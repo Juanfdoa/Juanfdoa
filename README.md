@@ -31,7 +31,6 @@ Currently focused on Backend Development with C# and .NET, while also maintainin
 ### Frontend
 - React
 - JavaScript
-- TypeScript
 - HTML & CSS
 
 ### Databases
@@ -94,5 +93,5 @@ My experience includes:
 
 ## Contact
 
-- LinkedIn: www.linkedin.com/in/juan-fernando-acevedo-patiño](https://www.linkedin.com/in/juan-fernando-acevedo-732094260/
+- LinkedIn: https://www.linkedin.com/in/juan-fernando-acevedo-732094260/
 - Email: juanfdoa@hotmail.com | jacevedopatio0@gmail.com
